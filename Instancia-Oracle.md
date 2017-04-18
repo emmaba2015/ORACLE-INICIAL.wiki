@@ -4,21 +4,16 @@ En una base de datos Oracle podemos encontrar vistas para casi todo lo que podam
 Para obtener el estado (demás de otros datos como la versión o su nombre) podemos usar la vista v$instance:
 
 SQL> select * from v$instance;
-
+----------------------------------------------------------------------------------
 INSTANCE_NUMBER INSTANCE_NAME
---------------- ----------------
 hostname
-----------------------------------------------------------------
 VERSION 	  STARTUP_ STATUS	PAR    THREAD# ARCHIVE LOG_SWITCH_WAIT
------------------ -------- ------------ --- ---------- ------- ---------------
 LOGINS	   SHU DATABASE_STATUS	 INSTANCE_ROLE	    ACTIVE_ST BLO
----------- --- ----------------- ------------------ --------- ---
 	      1 kalgon
 granit.systemadmin.es
 10.2.0.1.0	  08/03/11 OPEN 	NO	     1 STOPPED
 ALLOWED    NO  ACTIVE		 PRIMARY_INSTANCE   NORMAL    NO
-
-
+----------------------------------------------------------------------------------
 Sus campos más destacados son:
 
 INSTANCE_NAME: Nombre de la instancia
