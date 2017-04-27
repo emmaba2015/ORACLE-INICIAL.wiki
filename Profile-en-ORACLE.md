@@ -253,11 +253,6 @@ Enter user-name: usr_prueba/intento3
 ERROR:
 ORA-01017: invalid username/password; logon denied
 SP2-0157: unable to CONNECT to ORACLE after 3 attempts, exiting SQL*Plus
-Y para el idle_time, con las siguientes imágenes se puede comprobar:
-
-profile_idle_time_antes
-
-profile_idle_time_despues
 
 Conclusión
 
