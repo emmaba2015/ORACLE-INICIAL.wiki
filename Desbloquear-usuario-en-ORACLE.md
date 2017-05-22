@@ -1,4 +1,4 @@
-Desbloquear usuario en ORACLE
+**Desbloquear usuario en ORACLE**
 
 En Oracle podemos tener usuarios bloqueados por intentos de acceso con contraseñas erróneas, vamos a ver como podemos listarlos y cómo desbloquearlos:
 
@@ -16,11 +16,13 @@ SYSTEMADMIN		       LOCKED(TIMED)
 (...)
 
 9 rows selected.
+
 Una vez identificado el usuario bloqueado, lo podremos desbloquear mediante account unlock:
 
 SQL> alter user SYSTEMADMIN account unlock;
 
 User altered.
+
 Podemos ver como el account_status cambia de “LOCKED(TIMED)” a “OPEN“:
 
 SQL> SELECT username, account_status FROM dba_users;
