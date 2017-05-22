@@ -23,8 +23,9 @@ DEFAULT;PASSWORD_LIFE_TIME;PASSWORD;180
 DEFAULT;PASSWORD_REUSE_TIME;PASSWORD;UNLIMITED
 DEFAULT;PASSWORD_REUSE_MAX;PASSWORD;UNLIMITED
 DEFAULT;PASSWORD_VERIFY_FUNCTION;PASSWORD;NULL
-DEFAULT;PASSWORD_LOCK_TIME;PASSWORD;1
-DEFAULT;PASSWORD_GRACE_TIME;PASSWORD;7 
+DEFAULT;PASSWORD_LOCK_TIME;PASSWORD;
+DEFAULT;PASSWORD_GRACE_TIME;PASSWORD; 
+
 Como podemos observa vemos que para el ROLE Defaut la política de expiración de password está puesta a 180 días. Si nuestros usuarios tienen este ROLE asociado, están sujetos a esta política.
 
 Si queremos verificar a qué profile está asociado nuestro usuario, lo podemos hacer con la siguiente consulta:
@@ -36,4 +37,5 @@ ALTER PROFILE DEFAULT LIMIT PASSWORD_LIFE_TIME UNLIMITED;
 En caso de que nuestro usuario haya sido bloqueado debido a que ya pasaron los 180 días desde su creación o cambio de contraseña, podremos desbloquearlo y cambiar la contraseña de la siguiente forma
 
 SQL> alter user usuario identified by 'password';
+
 SQL> alter user usuario account unlock;
